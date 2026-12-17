@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "oremine",
+  "version": "1.0.0",
+  "name": "OreMine for Baritone",
+  "description": "Use one Baritone command to apply the mining preset and select one or more vanilla ores.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["uk.whittaker.oremine.OreMineClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-lifecycle-events-v1": "*",
+    "baritone": "26.3-1.11.1-21-gd12a75c4"
+  }
+}
